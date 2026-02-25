@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">AntiSnoring</string>
+    <string name="channel_name">Recording</string>
+    <string name="channel_description">Shows while audio is being recorded</string>
+    <string name="notification_title">Recording in progress</string>
+    <string name="notification_text">Tap to open</string>
+    <string name="action_record">Record</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_play">Play</string>
+    <string name="label_duration">Duration</string>
+    <string name="label_date">Date</string>
+    <string name="label_file">File</string>
+    <string name="dialog_rename_title">Rename recording</string>
+    <string name="dialog_rename_hint">Name</string>
+    <string name="dialog_ok">OK</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="permission_rationale">Microphone permission is required to record audio.</string>
+    <string name="recordings_empty">No recordings yet. Tap the microphone button to start.</string>
+    <string name="spectrum_label">FFT Spectrum</string>
+</resources>
